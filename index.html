@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josna John | AI & ML Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        h1, h2, h3, .font-heading {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .border-main {
+            border: 1px solid #000000;
+        }
+
+        .neo-shadow {
+            box-shadow: 4px 4px 0px #000000;
+        }
+
+        .neo-shadow-hover {
+            transition: all 0.2s ease;
+        }
+
+        .neo-shadow-hover:hover {
+            box-shadow: 8px 8px 0px #000000;
+            transform: translate(-2px, -2px);
+        }
+
+        .section-grid {
+            background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .badge {
+            background: #000;
+            color: #fff;
+            padding: 4px 12px;
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+        }
+
+        .skill-tag {
+            border: 1px solid #000;
+            padding: 6px 14px;
+            font-weight: 600;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+
+        .skill-tag:hover {
+            background: #000;
+            color: #fff;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Navigation -->
+    <header class="border-b border-black sticky top-0 bg-white z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center h-20 px-6">
+            <div class="font-heading font-bold text-2xl tracking-tighter">JOSNA JOHN.</div>
+            <nav class="hidden md:flex gap-12 font-bold text-xs uppercase tracking-widest">
+                <a href="#about" class="hover:underline underline-offset-4">About</a>
+                <a href="#skills" class="hover:underline underline-offset-4">Skills</a>
+                <a href="#education" class="hover:underline underline-offset-4">Education</a>
+                <a href="#certs" class="hover:underline underline-offset-4">Certs</a>
+            </nav>
+            <a href="mailto:josnaj461@gmail.com" class="border-main px-6 py-2 font-bold text-sm neo-shadow-hover bg-white">
+                Contact
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        
+        <!-- Hero Section -->
+        <section id="about" class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center py-12 md:py-24 border-b border-black">
+            <div class="space-y-8">
+                <div class="badge inline-block">Future AI Specialist</div>
+                <h1 class="text-6xl md:text-8xl font-bold tracking-tighter leading-none">
+                    ENGINEERING <br> THE FUTURE.
+                </h1>
+                <p class="text-xl text-zinc-600 max-w-lg leading-relaxed font-light">
+                    My name is <span class="font-bold text-black italic">Josna John</span>. I am focused on applying my <span class="underline decoration-2 underline-offset-4">technical skills</span> to provide professional service and hone my knowledge in a challenging, motivating environment.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4 font-bold text-sm">
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i> josnaj461@gmail.com
+                    </span>
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i> 8217347254
+                    </span>
+                </div>
+            </div>
+            <div class="section-grid border-main h-[400px] md:h-[500px] flex items-center justify-center relative">
+                <div class="border-main bg-white p-8 neo-shadow">
+                    <i data-lucide="brain" class="w-32 h-32"></i>
+                </div>
+                <div class="absolute bottom-10 right-10 bg-black text-white p-4 font-heading font-bold text-lg">
+                    CS | AI & ML
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 border-b border-black">
+            
+            <!-- Left Sidebar: Technical & Languages -->
+            <div class="lg:border-r border-black p-12 space-y-16">
+                <section id="skills">
+                    <h2 class="font-heading font-bold text-xs uppercase tracking-[0.3em] mb-8">Technical Expertise</h2>
+                    <div class="space-y-10">
+                        <div>
+                            <h3 class="text-sm font-bold uppercase mb-4 text-zinc-400">Programming</h3>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="skill-tag">C Programming (Beginner)</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-sm font-bold uppercase mb-4 text-zinc-400">Professional Traits</h3>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="skill-tag">Time Management</span>
+                                <span class="skill-tag">Teamwork</span>
+                                <span class="skill-tag">Problem Solving</span>
+                                <span class="skill-tag">Adaptability</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="font-heading font-bold text-xs uppercase tracking-[0.3em] mb-8">Language Proficiency</h2>
+                    <ul class="space-y-4 font-bold">
+                        <li class="flex justify-between items-center pb-2 border-b border-zinc-100">
+                            <span>English</span>
+                            <span class="text-xs uppercase text-zinc-400 tracking-tighter">Fluent</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-zinc-100">
+                            <span>Kannada</span>
+                            <span class="text-xs uppercase text-zinc-400 tracking-tighter">Native</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-zinc-100">
+                            <span>Malayalam</span>
+                            <span class="text-xs uppercase text-zinc-400 tracking-tighter">Native</span>
+                        </li>
+                        <li class="flex justify-between items-center pb-2 border-b border-zinc-100">
+                            <span>Hindi</span>
+                            <span class="text-xs uppercase text-zinc-400 tracking-tighter">Fluent</span>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Middle & Right Columns: Education & Certs -->
+            <div class="lg:col-span-2">
+                <!-- Education -->
+                <section id="education" class="p-12 border-b border-black">
+                    <h2 class="font-heading font-bold text-xs uppercase tracking-[0.3em] mb-12">Academic Journey</h2>
+                    
+                    <div class="space-y-12">
+                        <!-- Higher Edu -->
+                        <div class="group">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+                                <h3 class="text-3xl font-bold group-hover:italic transition-all">St. Aloysius Engineering College</h3>
+                                <span class="text-sm font-bold bg-zinc-100 px-3 py-1">Mangalore</span>
+                            </div>
+                            <p class="text-xl font-light text-zinc-600">B.Tech in Computer Science (Artificial Intelligence & Machine Learning)</p>
+                        </div>
+
+                        <!-- Schooling Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8 border-t border-zinc-100">
+                            <div class="border-main p-8 neo-shadow-hover">
+                                <div class="flex justify-between mb-4">
+                                    <span class="badge">79% Aggregate</span>
+                                    <span class="text-xs font-bold text-zinc-400 italic">2023-2025</span>
+                                </div>
+                                <h4 class="font-bold text-lg mb-2 leading-tight">St. Philomena Pre-University College</h4>
+                                <p class="text-sm text-zinc-500">Class 12th</p>
+                            </div>
+
+                            <div class="border-main p-8 neo-shadow-hover">
+                                <div class="flex justify-between mb-4">
+                                    <span class="badge">86% Aggregate</span>
+                                    <span class="text-xs font-bold text-zinc-400 italic">2013-2023</span>
+                                </div>
+                                <h4 class="font-bold text-lg mb-2 leading-tight">Knanaya Jyothi English Medium School</h4>
+                                <p class="text-sm text-zinc-500">Class 10th</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Certifications -->
+                <section id="certs" class="p-12">
+                    <h2 class="font-heading font-bold text-xs uppercase tracking-[0.3em] mb-12">Global Certifications</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="border-main p-6 hover:bg-zinc-50 transition-colors">
+                            <div class="mb-6"><i data-lucide="bot" class="w-8 h-8"></i></div>
+                            <h4 class="font-bold text-sm uppercase mb-2">IBM</h4>
+                            <p class="text-sm font-light">Certified: Build Your Own Chatbot</p>
+                        </div>
+                        <div class="border-main p-6 hover:bg-zinc-50 transition-colors">
+                            <div class="mb-6"><i data-lucide="sparkle" class="w-8 h-8"></i></div>
+                            <h4 class="font-bold text-sm uppercase mb-2">Infosys</h4>
+                            <p class="text-sm font-light">Certified: Generative AI Specialist</p>
+                        </div>
+                        <div class="border-main p-6 hover:bg-zinc-50 transition-colors">
+                            <div class="mb-6"><i data-lucide="cloud" class="w-8 h-8"></i></div>
+                            <h4 class="font-bold text-sm uppercase mb-2">Microsoft</h4>
+                            <p class="text-sm font-light">Azure Learning Challenge Certified</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="py-20 px-6 border-t border-black text-center">
+        <h2 class="font-heading font-bold text-4xl mb-6 tracking-tighter">LET'S CONNECT.</h2>
+        <a href="mailto:josnaj461@gmail.com" class="text-2xl font-light underline decoration-1 underline-offset-8 hover:text-zinc-500">josnaj461@gmail.com</a>
+        <div class="mt-12 text-[10px] font-bold uppercase tracking-[0.5em] text-zinc-400">
+            Josna John © 2026 Portfolio
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
